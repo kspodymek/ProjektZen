@@ -1,0 +1,1 @@
+# Projekt Zen\nDemo-ready pastel app. Open index.html in browser or use Live Server.
